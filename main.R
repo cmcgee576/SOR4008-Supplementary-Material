@@ -1,8 +1,8 @@
 # SOR 4008 - main file
-# runs every script in order, working directory needs to be the code folder (look at the github path)
+# runs every script in order, the working directory needs to be the code folder
 
-## packages
-install.packages(c("coda", "LearnBayes", "MCMCpack"))
+## packages (run once if not already installed)
+# install.packages(c("coda", "LearnBayes", "MCMCpack"))
 
 source("01_simulate_data.R")
 source("02_importance_sampling.R")
@@ -11,11 +11,11 @@ source("04_gibbs.R")
 source("05_packages.R")
 
 # simulation study
-## takes a long time (about 3.5 hours of computation, longer if the computer sleeps) simulation_results.rds is already included
-## so this line can be skipped and 07 will still run
-source("06_simulation_study.R")
+## takes about 3.5 hours of computation, so it is commented out
+## simulation_results.rds is already included and 07 reads from it
+# source("06_simulation_study.R")
 
-# tables and figures from simulation
+# tables and figures from the simulation
 source("07_results.R")
 
 print(sessionInfo())
